@@ -1,0 +1,1 @@
+NAVFIT-Edge was built for Windows with the latest version of Microsoft Edge or Google Chrome.  It may work in other browsers or operating systems with limited functionality, **but printing or PDF saves may be affected.**
