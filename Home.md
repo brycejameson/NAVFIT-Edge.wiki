@@ -4,9 +4,9 @@ NAVFIT-Edge is an open-source alternative to NAVFIT98A.  NAVFIT-Edge is designed
 
 NAVFIT-Edge, when downloaded from the official Github repository, has the following advantages over NAVFIT98A:
 
-* Open-Source.  Anyone is free to use, modify
+* Open-Source.  Anyone is free to use, modify, or incorporate the code as provided for under the MIT License. That means contributors can easily and quickly make useful adjustments and bug fixes all the way until the next generation of the Navy's performance evaluation system.  
 
-* Works ANYWHERE.  No internet connection required!  Can be stored anywhere you can store an HTML file.
+* Works ANYWHERE.  No internet connection required!  Can be stored anywhere you can store an HTML file.  In the middle of the Red Sea? Of course. On your laptop on a cross country flight? Yep. A few hundred feet below the surface on WESTPAC?  You bet.  If you have Windows and Edge/Chrome, you can work on your reports.
 
 * Agile updating
 
