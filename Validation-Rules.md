@@ -1,0 +1,111 @@
+# NAVFIT-Edge Validation Rules Reference
+
+Cross-referenced against **BUPERSINST 1610.10H CH-1** (30 Jul 2025 / 16 Dec 2025 change). Most administrative/duties/traits/promotion block rules trace to Chapter 1 (Enclosure (2)), Section 1-2, "Instructions for Specific Blocks," which is organized by block number rather than further sub-paragraphs — citations below give the most specific chapter/section or block-note identified in the instruction text.
+
+| Block # | Source Line(s) | BUPERSINST 1610.10 Cross-Reference | Generated Error/Warning Text | Rule Function (1 sentence) |
+|---|---|---|---|---|
+| B1 | 3015 | Ch 1 (Encl 2), Sec 1-2, Block 1 | Member name (Block 1) is required. | Flags a blank Block 1 entry, since a member name is mandatory. |
+| B1 | 3016 | Ch 1 (Encl 2), Sec 1-2, Block 1 | Name should be in LAST, FIRST MI SUFFIX format — no comma detected. | Warns when Block 1 lacks a comma, since the instruction requires a comma after the last name. |
+| B1 | 3017 | Ch 1 (Encl 2), Sec 1-2, Block 1 | Block 1 exceeds {N} character limit. | Warns when the entered name text exceeds the field's allotted character limit. |
+| B2 | 3019 | Ch 1 (Encl 2), Sec 1-2, Block 2 | Grade/Rate (Block 2) is required. | Flags a blank Block 2 (Grade/Rate) entry as mandatory. |
+| B2 | 3020 | Ch 1 (Encl 2), Sec 1-2, Block 2 | Block 2 exceeds {N} character limit. | Warns when the Block 2 entry exceeds its character limit. |
+| B2 | 3025-3028 | Ch 1 (Encl 2), Sec 1-2, Block 2 (Note 1: summary group comparison) | Invalid summary group. Block 2, Grade/Rate, must be the same on all reports. | For FITREPs, rejects a summary group where Block 2 grade differs across reports. |
+| B2 | 3029-3033 | Ch 1 (Encl 2), Sec 1-2, Block 2 (Note 1: summary group comparison) | Block 2 paygrade does not match across all reports in this group. | For non-FITREP reports, warns (rather than errors) when derived paygrade differs across the group. |
+| B2 | 3037-3039 | Ch 1 (Encl 2), Sec 1-2, Block 2 | Invalid entry in Block 2. Must be one of: {officer grades list}. | Rejects a FITREP Block 2 entry that isn't a recognized officer grade abbreviation. |
+| B3 | 3042 | Ch 1 (Encl 2), Sec 1-2, Block 3 | Designator/Warfare (Block 3) should be entered. | Warns when Block 3 (designator/warfare qualification) is left blank. |
+| B3 | 3043 | Ch 1 (Encl 2), Sec 1-2, Block 3 | Block 3 exceeds {N} character limit. | Warns when the Block 3 entry exceeds its character limit. |
+| B3 | 3048-3052 | Ch 1 (Encl 2), Sec 1-2, Block 3 (Note: summary group comparison) | Invalid summary group. Block 3, Designator, must be in the same competitive category on all reports. | For FITREPs, rejects a summary group whose members' designators fall into different competitive categories. |
+| B4 | 3057 | Ch 1 (Encl 2), Sec 1-2, Block 4 | SSN (Block 4) is required. | Flags a missing Social Security Number entry in Block 4. |
+| B4 | 3058 | Ch 1 (Encl 2), Sec 1-2, Block 4 | SSN must be 9 digits. | Rejects an SSN entry that does not contain exactly 9 digits. |
+| B5 | 3060 | Ch 1 (Encl 2), Sec 1-2, Block 5 | Duty Status (Block 5) is required. | Flags a missing Duty/Competitive Status selection in Block 5. |
+| B5 | 3061-3063 | Ch 1 (Encl 2), Sec 1-2, Block 5 (summary group comparison) | Invalid summary group. Block 5, Duty/Competitive Status, must be the same on all reports. | Rejects a summary group whose members have differing Block 5 duty status. |
+| B6 | 3066 | Ch 1 (Encl 2), Sec 1-2, Block 6 | UIC (Block 6) is required. | Flags a missing Unit Identification Code entry in Block 6. |
+| B6 | 3067 | Ch 1 (Encl 2), Sec 1-2, Block 6 | Block 6 exceeds {N} character limit. | Warns when the Block 6 UIC entry exceeds its character limit. |
+| B7 | 3069 | Ch 1 (Encl 2), Sec 1-2, Block 7 | Ship/Station (Block 7) is required. | Flags a missing Ship/Station entry in Block 7. |
+| B7 | 3070 | Ch 1 (Encl 2), Sec 1-2, Block 7 | Block 7 exceeds {N} character limit. | Warns when the Block 7 entry exceeds its character limit. |
+| B8 | 3081-3086 | Ch 1 (Encl 2), Sec 1-2, Block 8 | Promotion Status (B8) is required. | Flags a missing Block 8 Promotion Status entry. |
+| B8 | 3081-3086 | Ch 1 (Encl 2), Sec 1-2, Block 8 | Promotion Status (B8) exceeds {N} character limit. | Warns when the Block 8 entry exceeds its character limit. |
+| B8 | 3087-3089 | Ch 1 (Encl 2), Sec 1-2, Block 8 (summary group comparison) | Invalid summary group. Promotion Status (B8) must be the same on all reports. | Rejects a summary group whose members' Block 8 promotion status entries differ. |
+| B22 | 3081-3086 | Ch 1 (Encl 2), Sec 1-2, Block 22 | RS Name (B22) is required. | Flags a missing Reporting Senior Name entry in Block 22. |
+| B22 | 3087-3089 | Ch 1 (Encl 2), Sec 1-2, Block 22 (summary group comparison) | Invalid summary group. RS Name (B22) must be the same on all reports. | Rejects a summary group whose members' Block 22 RS Name entries differ. |
+| B23 | 3081-3086 | Ch 1 (Encl 2), Sec 1-2, Block 23 | RS Grade (B23) is required. | Flags a missing Reporting Senior Grade entry in Block 23. |
+| B23 | 3087-3089 | Ch 1 (Encl 2), Sec 1-2, Block 23 (summary group comparison) | Invalid summary group. RS Grade (B23) must be the same on all reports. | Rejects a summary group whose members' Block 23 RS Grade entries differ. |
+| B24 | 3082-3083 | Ch 1 (Encl 2), Sec 1-2, Block 24 | Block 24, RS Designator, is blank. Should only be blank for civilian and Navy enlisted reporting seniors. | Warns when RS Designator is blank, since it should normally be populated for officer reporting seniors. |
+| B24 | 3087-3089 | Ch 1 (Encl 2), Sec 1-2, Block 24 (summary group comparison) | Invalid summary group. RS Designator (B24) must be the same on all reports. | Rejects a summary group whose members' Block 24 RS Designator entries differ. |
+| B25 | 3081-3086 | Ch 1 (Encl 2), Sec 1-2, Block 25 | RS Title (B25) is required. | Flags a missing Reporting Senior Title entry in Block 25. |
+| B25 | 3087-3089 | Ch 1 (Encl 2), Sec 1-2, Block 25 (summary group comparison) | Invalid summary group. RS Title (B25) must be the same on all reports. | Rejects a summary group whose members' Block 25 RS Title entries differ. |
+| B26 | 3081-3086 | Ch 1 (Encl 2), Sec 1-2, Block 26 | RS UIC (B26) is required. | Flags a missing Reporting Senior UIC entry in Block 26. |
+| B26 | 3087-3089 | Ch 1 (Encl 2), Sec 1-2, Block 26 (summary group comparison) | Invalid summary group. RS UIC (B26) must be the same on all reports. | Rejects a summary group whose members' Block 26 RS UIC entries differ. |
+| B8 | 3093-3096 | Ch 1 (Encl 2), Sec 1-2, Block 45, Note 2 | Invalid entry in Block 8, Promotion Status. Entry of "SELECTED" not authorized for O-1 personnel. | Rejects a "SELECTED" promotion status paired with O-1/ENS grade in Block 2 (no explicit O-1 restriction on Block 8 itself was found in the instruction's Block 8 table). |
+| B15 | 3098-3101 | Ch 1 (Encl 2), Sec 1-2, Block 15 (summary group comparison) | Invalid summary group. Block 15, Report End Date, must be the same on all reports. | Rejects a summary group whose members' Block 15 end dates differ. |
+| B27 | 3105-3106 | Ch 1 (Encl 2), Sec 1-2, Block 27 | RS SSN (Block 27) is required. | Flags a missing Reporting Senior SSN entry in Block 27. |
+| B27 | 3107 | Ch 1 (Encl 2), Sec 1-2, Block 27 | RS SSN must be 9 digits. | Rejects an RS SSN entry that does not contain exactly 9 digits. |
+| B27 | 3108-3110 | Ch 1 (Encl 2), Sec 1-2, Blocks 22-27 (summary group comparison) | Invalid summary group. Blocks 22-27 must be the same on each report. | Rejects a summary group whose members' RS SSN (and by extension Blocks 22-27) entries differ. |
+| B21 | 3113-3116 | Ch 1 (Encl 2), Sec 1-2, Block 21 (summary group comparison) | Invalid summary group. Block 21, Billet Subcategory, must be the same on all reports. | Rejects a summary group whose members' Block 21 Billet Subcategory entries differ. |
+| B9 | 3119 | Ch 1 (Encl 2), Sec 1-2, Block 9 | Date Reported (Block 9) is required. | Flags a missing Date Reported entry in Block 9. |
+| B9 | 3120 | Ch 1 (Encl 2), Sec 1-2, Block 9 | Date Reported must be YYMMMDD (e.g., 24JAN15). | Rejects a Block 9 date that doesn't match the required YYMMMDD format. |
+| B10-13 | 3122 | Ch 1 (Encl 2), Sec 1-2, Blocks 10-13 | An occasion for report (Blocks 10–13) must be selected. | Flags a report where no occasion-for-report checkbox has been selected. |
+| B13 | 3123 | Ch 1 (Encl 2), Sec 1-2, Blocks 10-13 | Special (B13) cannot be combined with another occasion. | Rejects a Block 13 "Special" occasion selected together with another occasion checkbox. |
+| B10-13 | 3124-3127 | Ch 1 (Encl 2), Sec 1-2, Blocks 10-13 (summary group comparison) | Invalid summary group. Block 10-13, Occasion for Report, must be the same on all reports. | Rejects a summary group whose members' selected occasion-for-report checkboxes differ. |
+| B14 | 3130 | Ch 1 (Encl 2), Sec 1-2, Blocks 14-15 | Period FROM (Block 14) is required. | Flags a missing report-period start date in Block 14. |
+| B14 | 3131 | Ch 1 (Encl 2), Sec 1-2, Blocks 14-15 | FROM date must be YYMMMDD. | Rejects a Block 14 date that doesn't match the required YYMMMDD format. |
+| B15 | 3133 | Ch 1 (Encl 2), Sec 1-2, Blocks 14-15 | Period TO (Block 15) is required. | Flags a missing report-period end date in Block 15. |
+| B15 | 3134 | Ch 1 (Encl 2), Sec 1-2, Blocks 14-15 | TO date must be YYMMMDD. | Rejects a Block 15 date that doesn't match the required YYMMMDD format. |
+| B14-15 | 3136-3139 | Ch 1 (Encl 2), Sec 1-2, Blocks 14-15 | TO date must be after FROM date. | Rejects a report period whose Block 15 end date precedes its Block 14 start date. |
+| B14-15 | 3140 | Ch 3, Sec 3-4/3-5 (15-month maximum) | Period of report exceeds maximum authorized limit of 15 months. | Warns that the reporting period exceeds the 15-month maximum allowed without PERS-32 approval. |
+| B14-15 | 3140 | Ch 3, Sec 3-4/3-5 (15-month maximum) | Report period is {N} months — verify authorized limits. | Warns when the report period runs longer than 12 months so the user can double-check it's within limits. |
+| B10 | 3144-3151 | Ch 3, Sec 3-4/3-6 (periodic report eligibility) | {grade} personnel no longer receive periodic reports — Block 10 should not be checked. | Flags a Periodic occasion checked for a paygrade/designator combination no longer eligible for periodic reports. |
+| B15 | 3152-3163 | Ch 3, Sec 3-4/3-6 (periodic report calendar) | Periodic report for {grade}: Block 15 should be {expected date} (any year), found {entered date}. | Checks that a Periodic report's Block 15 end date matches the fixed calendar date required for that paygrade. |
+| B16 | 3168-3172 | Ch 6, Not Observed (NOB) Reports | NOB reports cannot be combined with observed reports in the same group file. | Rejects a summary group that mixes Not Observed and observed reports together. |
+| B17-19 | 3175 | Ch 1 (Encl 2), Sec 1-2, Blocks 17-19 | Type of Report (Blocks 17–19) must be selected. | Flags a report where no Type of Report checkbox has been selected. |
+| B20 | 3179 | Ch 1 (Encl 2), Sec 1-2, Block 20 | Physical Readiness (Block 20) should be entered. | Warns when the Physical Readiness/PFA code field in Block 20 is left blank. |
+| B20 | 3180 | Ch 1 (Encl 2), Sec 1-2, Block 20 | Block 20 exceeds {N} character limit. | Warns when the Block 20 entry exceeds its character limit. |
+| B20 | 3182-3183 | Ch 1 (Encl 2), Sec 1-2, Block 20 (PFA/CFA codes table) | PFA codes must be P, F, B, M, W, or N only. | Rejects Block 20 characters that fall outside the defined set of PFA/CFA result codes. |
+| B20/B29 | 3184-3186 | Ch 1 (Encl 2), Sec 1-2, Block 20, Note 3 / Block 29 | PFA code "B" requires PRT non-participation explanation in Block 29. | Warns that a "B" (non-participation) PFA code should be explained in the Block 29 narrative. |
+| B21 | 3188 | Ch 1 (Encl 2), Sec 1-2, Block 21 | Billet Subcategory (Block 21) is required. Use "NA" if not applicable. | Flags a missing Block 21 Billet Subcategory entry. |
+| B21 | 3189 | Ch 1 (Encl 2), Sec 1-2, Block 21 (Billet Subcategory table) | Unauthorized use of Special billet subcategory in Block 21 unless approved in advance by CHNAVPERS. | Warns when a SPECIALxx billet subcategory code is used, since that code requires advance CHNAVPERS approval. |
+| B28 | 3191 | Ch 1 (Encl 2), Sec 1-2, Block 28 | Command Employment (Block 28) should be entered. | Warns when the Block 28 Command Employment narrative is left blank. |
+| B28 | 3192 | Ch 1 (Encl 2), Sec 1-2, Block 28 | Block 28 exceeds {N} total character limit. | Warns when the Block 28 entry exceeds its total character limit. |
+| B29 | 3194 | Ch 1 (Encl 2), Sec 1-2, Block 29 | Primary Duties (Block 29) should be entered. | Warns when the Block 29 narrative is left blank. |
+| B29 | 3195 | Ch 1 (Encl 2), Sec 1-2, Block 29 | Primary duty abbreviation (Block 29 box) should be entered. | Warns when the short-form Block 29 abbreviation box is left blank. |
+| B29 | 3196 | Ch 1 (Encl 2), Sec 1-2, Block 29 | Block 29 abbreviation exceeds {N} characters. | Rejects a Block 29 abbreviation longer than the 14-character limit specified in the instruction. |
+| B20 | 3198 | Ch 1 (Encl 2), Sec 1-2, Block 20 | Physical Readiness (Block 20) is empty — verify PFA data or mark N/A. | A second, duplicate check warning that Block 20 is blank and should be verified or marked N/A. |
+| B30 | 3201-3203 | Ch 1 (Encl 2), Sec 1-2, Block 30 / Ch 18, Performance Counseling | Date Counseled must be YYMMMDD, "NOT REQ", or "NOT PERF". | Rejects a Block 30 entry that isn't a valid date or one of the two accepted status codes. |
+| B30 | 3204 | Ch 1 (Encl 2), Sec 1-2, Block 30 | Block 30 is "NOT PERF" — ensure an explanation is provided in comments. | Warns that a "NOT PERF" counseling entry should be explained elsewhere in the report. |
+| B31 | 3205-3207 | Ch 1 (Encl 2), Sec 1-2, Block 31 | Counselor name (B31) is required when a counseling date is entered. | Flags a missing Block 31 counselor name when Block 30 shows an actual counseling date. |
+| B31 | 3209 | Ch 1 (Encl 2), Sec 1-2, Block 31 | Block 31 exceeds {N} character limit. | Warns when the Block 31 entry exceeds its character limit. |
+| Trait block | 3217 | Encl (1), Sec 12 / Ch 1 (Encl 2), Sec 1-2, Blocks 33-40 | Block {N} is missing a trait grade. | Flags any performance trait block (CHIEFEVAL) left without a grade. |
+| B40 | 3218 | Ch 13, Guidance for Comments | 1.0 grade ({traits}) must be substantiated in RS comments. | Requires that any 1.0 (Significant Problems) trait grade on a CHIEFEVAL be explained in the reporting senior's comments. |
+| B40 | 3219 | Ch 13, Guidance for Comments | 2.0 grade ({traits}) must be substantiated in RS comments. | Requires that any 2.0 (Progressing) trait grade on a CHIEFEVAL be explained in the reporting senior's comments. |
+| B33-39 | 3220 | Ch 1 (Encl 2), Sec 1-2, Block 45 (Promotable trait allowance) | A Promotable recommendation may not be assigned with three or more traits graded 2.0. | Enforces the rule that Promotable allows at most two Progressing (2.0) trait grades. |
+| B33-39 | 3221 | Ch 1 (Encl 2), Sec 1-2, Block 45 | A 1.0 grade prohibits Promotable or higher. | Enforces that any 1.0 trait grade rules out a Promotable, Must Promote, or Early Promote recommendation. |
+| B33-39 | 3222 | Ch 1 (Encl 2), Sec 1-2, Block 45 | A 2.0 grade prohibits Must Promote or Early Promote. | Enforces that any 2.0 trait grade rules out a Must Promote or Early Promote recommendation. |
+| Trait block | 3227 | Encl (1), Sec 12 / Ch 1 (Encl 2), Sec 1-2, Blocks 33-39 | Block {N} is missing a trait grade. | Flags any performance trait block (EVAL/FITREP) left without a grade. |
+| B33-39 | 3228 | Ch 13, Guidance for Comments | 1.0 grade ({traits}) must be substantiated in comments. | Requires that any 1.0 trait grade on an EVAL/FITREP be explained in the comments block. |
+| B33-39 | 3229 | Ch 13, Guidance for Comments | Three or more 2.0 grades require substantiation in comments. | Requires an explanation in comments when three or more traits are graded 2.0. |
+| B33-39 | 3230 | Ch 1 (Encl 2), Sec 1-2, Block 45 (Promotable trait allowance) | A Promotable recommendation may not be assigned with three or more traits graded 2.0. | Enforces that Promotable allows at most two Progressing (2.0) trait grades on EVAL/FITREP. |
+| B35 (EO trait) | 3231 | Ch 1 (Encl 2), Sec 1-2, Block 45 | A 2.0 in Equal Opportunity prohibits Promotable or higher. | Enforces the requirement that Command/Organizational Climate/Equal Opportunity be graded 3.0 or higher to retain a Promotable-or-higher recommendation. |
+| B33-39 | 3232 | Ch 1 (Encl 2), Sec 1-2, Block 45 | A 1.0 grade prohibits Promotable or higher. | Enforces that any 1.0 trait grade rules out a Promotable, Must Promote, or Early Promote recommendation. |
+| B33-39 | 3233 | Ch 1 (Encl 2), Sec 1-2, Block 45 | A 2.0 grade prohibits Must Promote or Early Promote. | Enforces that any 2.0 trait grade rules out a Must Promote or Early Promote recommendation. |
+| B33-39 | 3238-3239 | Ch 1 (Encl 2), Sec 1-2, Blocks 33-39/48 (NOB) | Not Observed reports must have no trait grades. | Rejects trait grades entered on a CHIEFEVAL marked wholly Not Observed. |
+| B33-39 | 3240-3241 | Ch 1 (Encl 2), Sec 1-2, Blocks 33-39/45 (NOB) | Not Observed reports must have no trait grades. | Rejects trait grades entered on an EVAL/FITREP marked wholly Not Observed. |
+| B45 | 3246 | Ch 1 (Encl 2), Sec 1-2, Block 45 | Promotion Recommendation is required for observed reports. | Flags an observed report that is missing a promotion recommendation. |
+| B45 | 3247 | Ch 1 (Encl 2), Sec 1-2, Block 45 | Not Observed reports must have NOB promotion recommendation. | Rejects a promotion recommendation other than NOB on a wholly Not Observed report. |
+| B43 | 3248 | Ch 16, Sec 16-2(c) | Significant Problems must be justified in comments. | Requires that a Significant Problems recommendation, which withdraws any prior advancement recommendation, be explained in comments. |
+| B45 | 3249 | Ch 16, Sec 16-2(b) | Verify member has not previously received Promotable or higher in this paygrade. | Warns to double-check the Progressing rule that bars marking Progressing after a higher recommendation already exists in the current grade. |
+| B45 | 3252-3256 | Ch 1 (Encl 2), Sec 1-2, Block 45, Note 2 | Maximum promotion recommendation for ENS/LTJG is Promotable (designators 6000-6999 excepted). | Rejects a Must Promote/Early Promote recommendation for O-1/O-2 FITREPs outside the LDO 6000-6999 designator exception. |
+| B47 | 3260 | Ch 1 (Encl 2), Sec 1-2, EVAL Block 47 | Entry required in Block 47, Enlisted Retention. | Flags a missing Enlisted Retention entry on an EVAL report. |
+| B43 | 3263 | Ch 1 (Encl 2), Sec 1-2, Block 43 | Comments on Performance should be entered for observed reports. | Warns when the comments block is blank on an observed report. |
+| B43 | 3264-3266 | Ch 1 (Encl 2), Sec 1-2, Blocks 40/41/43 (character limits) | Comments exceed maximum length for B43. | Warns when the comments text exceeds the maximum length allotted for the applicable block. |
+| B41 | 3267-3269 | Encl (1), Sec 9, Get Real Get Better (GRGB) | GRGB comments are mandatory for CDR and CAPT FITREPs. | Requires that FITREP comments for CDR/CAPT reference Get Real Get Better behaviors. |
+| B43 | 3271-3272 | Ch 13, Sec g(5) | Reports on E-4 through E-6 personnel are required to include Post-Summary Group RSCA (PSG RSCA) in the comments block. | Requires the reporting senior's cumulative average be included in comments (the instruction itself specifies E-5/E-6, not E-4). |
+| SUMMARY | 3276-3282 | Ch 1 (Encl 2), Sec 1-2, Block 45 (EP/MP quota table) | EP count ({N}) exceeds limit of {N} for group of {N}. | Rejects a summary group whose Early Promote count exceeds the percentage cap for its size and paygrade. |
+| SUMMARY | 3283 | Ch 1 (Encl 2), Sec 1-2, Block 45 (EP/MP quota table) | EP+MP combined ({N}) exceeds limit of {N} for group of {N}. | Rejects a summary group whose combined Early Promote and Must Promote count exceeds the combined percentage cap. |
+| RSCA | 3289-3290 | Ch 13, Sec g(5) / Ch 16 | RSCA Calculation is required — enter a manual RSCA value or Historical Trait Grade Count/Sum. | Requires a Reporting Senior Cumulative Average value be available before a CHIEFEVAL can pass validation. |
+| RSCA | 3291 | Ch 13, Sec g(5) | RSCA is necessary to accurately calculate Post-Summary Group RSCA. Enter a manual RSCA value or Historical Trait Grade Count/Sum. | Warns that a missing RSCA value will prevent an accurate PSG RSCA figure on an EVAL. |
+| RSCA | 3292 | Ch 13, Sec g(5) | RSCA should be carefully considered when grading FITREPs. Enter a manual RSCA value or Historical Trait Grade Count/Sum. | Warns that a missing RSCA value should be supplied for a FITREP as a grading reference. |
+| EMAIL | 3295-3297 | Encl (1), Summary Letter guidance | E-Mail must be a valid email address. | Rejects a summary group contact email that doesn't match a standard email address pattern. |
+| ON-TIME | 3299-3301 | Ch 1 (Encl 2), Sec 1-2, Sec 1-4, Submission/Mailing Procedures | Report submitted late — a letter explaining the reason for late submission is required, attached to the summary group for NAVPERSCOM. | Warns that a late submission needs an explanatory letter attached, per the 15-day mailing requirement. |
+| RANK | 3313-3317 | Ch 1 (Encl 2), Sec 1-2, Block 45 (unique summary rank) | Duplicate summary ranking numbers detected. Each member must have a unique rank. | Rejects a summary group in which two or more members share the same relative-ranking number. |
+| B20/B29 | 3320-3327 | Ch 1 (Encl 2), Sec 1-2, Block 20, Note 3 | Verify PFA properly documented in Block 29. | Warns to double-check that a P/F Physical Readiness code in Block 20 is documented with PFA details in Block 29. |
+| B43 | 3710-3755 | Ch 1 (Encl 2), Sec 1-2, Blocks 40/43 (character/line limits) | (No text string generated — the edit is silently rejected and the textarea is flagged with a red "field-error" border.) | Blocks further typing once the Comments textarea would exceed its maximum wrapped line count (18 lines standard, 6 for CHIEFEVAL). |
