@@ -7,6 +7,9 @@ Note:  If you already have an HTML file to edit, skip to step 2.
 * Step 1:  Create a blank HTML file by opening Notepad, then press Ctrl-S to save.  Change the "Save as type:" box to "All Files (\*.\*)".  Then name the file "NAVFIT-Edge.html" and click "Save" again.  
 * Step 2:  Navigate to [the Github page where the source code lives](https://github.com/brycejameson/NAVFIT-Edge/blob/main/NAVFIT-Edge.html).
 * Step 3:  Click the "Copy Raw File" button.  It looks like: 
+<img width="838" height="536" alt="1000030464" src="https://github.com/user-attachments/assets/81afdfe2-c510-45d0-a3a2-30a611d33dfa" />
+<img width="838" height="536" alt="1000030465" src="https://github.com/user-attachments/assets/8a50fccb-7eba-48cf-a1a4-b2724e1e017a" />
+
 * Step 4:  Click somewhere in the Notepad window with your NAVFIT-Edge.html file opened. If you are replacing old code, just press Ctrl-A to "Select All".
 * Step 5:  Press Ctrl-V to "Paste", replacing the entire file with the code you just copied.
 * Step 6:  Save the NAVFIT-Edge.html file.
