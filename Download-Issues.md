@@ -20,5 +20,5 @@ Note:  If you already have an HTML file to edit, skip to step 2.
 
 * Step 6:  Save the NAVFIT-Edge.html file.
 
-That's it!  You can now open NAVFIT-Edge in your browser with the file you just made.
+That's it!  You can now open NAVFIT-Edge in your browser with the file you just made.  You can also save the file into a .ZIP archive (Right click on it, select "Show More Options", select "Send To...", and select "Compressed (Zipped) Folder...") so that it's easy to send through emails.
 
