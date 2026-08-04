@@ -1,4 +1,4 @@
-<img width="960" height="400" alt="NAVFIT-Edge_Hero_Banner" src="https://github.com/user-attachments/assets/71b7d56d-71b0-4813-8e06-fa21f4e76268" />
+<img width="640" height="267" alt="NAVFIT-Edge_Hero_Banner" src="https://github.com/user-attachments/assets/71b7d56d-71b0-4813-8e06-fa21f4e76268" />
 
 Welcome to the NAVFIT-Edge wiki!
 
