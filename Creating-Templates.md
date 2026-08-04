@@ -1,6 +1,6 @@
 Templates can save time and keystrokes, ensuring that administrators don't have to make the same edits repeatedly, and reducing confusion from Sailors asked to provide their inputs to the chain of command.
 
-## Template instructions:
+## Template instructions
 
 1. Create a new EVAL/FITREP/CHIEFEVAL group. (You’ll need to do these steps once for each type of group.)
 
