@@ -1,3 +1,5 @@
+<img width="1920" height="800" alt="NAVFIT-Edge_Hero_Banner" src="https://github.com/user-attachments/assets/71b7d56d-71b0-4813-8e06-fa21f4e76268" />
+
 Welcome to the NAVFIT-Edge wiki!
 
 NAVFIT-Edge is an open-source alternative to NAVFIT98A.  NAVFIT-Edge is designed to make Sailors' lives easier with user experience (UX) improvements, more powerful validation, and maximum portability.  
