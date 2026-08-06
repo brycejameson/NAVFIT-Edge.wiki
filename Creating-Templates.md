@@ -13,4 +13,5 @@ Templates can save time and keystrokes, ensuring that administrators don't have 
 
 4. Now, close the template and use as desired.
 
-_Note: When you open the template again, avoid clicking “Quicksave”, which will save to the file you just opened!_
+> [!NOTE]
+> _When you open the template again, avoid clicking “Quicksave”, which will save to the file you just opened!_
