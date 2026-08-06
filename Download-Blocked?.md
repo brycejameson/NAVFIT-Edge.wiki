@@ -2,7 +2,8 @@
 
 This code can be copied and pasted directly into an HTML (.html) file on your machine.  HTML files are text-based and human readable.  They give specific instructions to a web browser like Edge, Chrome, or Firefox on what information to display in the window, how to display it, and how it should behave.  These instructions range from very simple for one-page sites to extremely complex to give structure to make sophisticated applications, like NAVFIT-Edge.
 
-Note:  If you already have an HTML file to edit, skip to step 2.
+> [!NOTE]
+> _If you already have an HTML file to edit, skip to step 2._
 
 * Step 1:  Create a blank HTML file by opening Notepad, then press Ctrl-S to save.  Change the "Save as type:" box to "All Files (\*.\*)".  Then name the file "NAVFIT-Edge.html" and click "Save" again.
 
