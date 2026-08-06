@@ -1,6 +1,6 @@
 # NAVFIT-Edge Validation Rules Reference
 
-Cross-referenced against **BUPERSINST 1610.10H CH-1** (30 Jul 2025 / 16 Dec 2025 change). Most administrative/duties/traits/promotion block rules trace to Chapter 1 (Enclosure (2)), Section 1-2, "Instructions for Specific Blocks," which is organized by block number rather than further sub-paragraphs — citations below give the most specific chapter/section or block-note identified in the instruction text.
+Cross-referenced against **BUPERSINST 1610.10H CH-2** (26 May 2026 changes). Most administrative/duties/traits/promotion block rules trace to Chapter 1 (Enclosure (2)), Section 1-2, "Instructions for Specific Blocks," which is organized by block number rather than further sub-paragraphs — citations below give the most specific chapter/section or block-note identified in the instruction text.
 
 | Block # | Source Line(s) | BUPERSINST 1610.10 Cross-Reference | Generated Error/Warning Text | Rule Function (1 sentence) |
 |---|---|---|---|---|
