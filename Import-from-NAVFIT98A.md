@@ -1,3 +1,6 @@
+> [!NOTE]
+> NAVFIT-Edge is unaffected by the latest update to NAVFIT98Av33 in Patch 2. NAVFIT-Edge can read XML files using these steps whether the NAVFIT98A database is in the old OR new format.  No extra conversion tool needed.
+
 NAVFIT-Edge imports from the XML export format produced by Microsoft Access .accdb files, the NAVFIT98A storage format. Follow these steps to export that data:
 
 1. Open the .accdb file containing NAVFIT98A data using Microsoft Access and select "Reports"
